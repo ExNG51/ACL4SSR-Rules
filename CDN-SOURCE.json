@@ -1,12 +1,14 @@
 {
-  "schemaVersion": 1,
-  "publisherVersion": 1,
-  "source": {
-    "repository": "ExNG51/ACL4SSR-Rules",
-    "commit": "384af1b35d29df946013cf8912db1c3e40935ce5",
-    "tree": "df8bdd25c487bedfa733f147d1779e92a7085d64"
+  "schemaVersion": 2,
+  "upstream": {
+    "repository": "ACL4SSR/ACL4SSR",
+    "branch": "master",
+    "commit": "a901ebd628df86146e4cea79a458b13c1c824843",
+    "tree": "1b8349828e2f213af823acd2e42f02b0f7af510a"
   },
-  "upstream": "ACL4SSR/ACL4SSR",
+  "compilerVersion": 1,
+  "gateVersion": 1,
+  "sourceConfigDigest": "3a944d1de385290394cd32e1e19477bf7c15e152497588a12d53a1ff9a7c183d",
   "rulePaths": [
     "Clash/BanAD.list",
     "Clash/ChinaMedia.list",
@@ -21,32 +23,40 @@
       "path": "Clash/BanAD.list",
       "mode": "100644",
       "blob": "01ef2a46db953e446f7f7dbdc03fd841eb8dba6e",
-      "bytes": 15593
+      "bytes": 15593,
+      "rawBlob": "01ef2a46db953e446f7f7dbdc03fd841eb8dba6e",
+      "ruleCount": 589
     },
     {
       "path": "Clash/ChinaMedia.list",
       "mode": "100644",
       "blob": "198518ea1244300a8a4b085545224ea4b9e79c54",
-      "bytes": 1325
+      "bytes": 1325,
+      "rawBlob": "198518ea1244300a8a4b085545224ea4b9e79c54",
+      "ruleCount": 39
     },
     {
       "path": "Clash/Download.list",
       "mode": "100644",
       "blob": "ba9af58afac21e81c1dceb0992b3f7153eccc769",
-      "bytes": 928
+      "bytes": 928,
+      "rawBlob": "ba9af58afac21e81c1dceb0992b3f7153eccc769",
+      "ruleCount": 22
     },
     {
       "path": "Clash/Ruleset/Wechat.list",
       "mode": "100644",
       "blob": "e9b23cad1c1f2bec19060b5259a581aea8418510",
-      "bytes": 694
+      "bytes": 694,
+      "rawBlob": "e9b23cad1c1f2bec19060b5259a581aea8418510",
+      "ruleCount": 21
     },
     {
       "path": "README.md",
       "mode": "100644",
       "blob": "1a4d7cbff2347f2ebc8133cc941791beff005eaf",
-      "bytes": 9163
+      "bytes": 9163,
+      "rawBlob": "1a4d7cbff2347f2ebc8133cc941791beff005eaf"
     }
-  ],
-  "selection": "Original source blobs selected without modification."
+  ]
 }
